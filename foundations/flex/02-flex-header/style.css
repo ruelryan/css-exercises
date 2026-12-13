@@ -1,6 +1,9 @@
 .header  {
   font-family: monospace;
   background: papayawhip;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .logo {
@@ -9,6 +12,7 @@
   color: tomato;
   background: white;
   padding: 4px 32px;
+  margin: 8px;
 }
 
 ul {
@@ -22,4 +26,21 @@ a {
   padding: 8px;
   /* this removes the line under the links */
   text-decoration: none;
+}
+
+
+.right-links ul {
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px;
+  margin: 0;
+  gap: 8px;
+}
+
+.left-links ul {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-start;
+  padding: 10px;
+  margin: 0;
 }
